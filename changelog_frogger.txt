@@ -1,0 +1,22 @@
+====================
+     2026-12-05
+====================
+LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)
+Security patch: 2026-11-01
+
+* Camera:
+  - Disabled framework JPEG-R / Ultra HDR capture encoding to prevent camera photo saving failures
+
+* Charging:
+  - Added thermal charging control: charge current now steps down with shell temperature using stock thresholds and limits, keeping the phone cooler while fast charging
+  - Removed Nothing's charge service, which conflicted with the new charging control
+
+* Haptics:
+  - Added support for choosing multiple vibration strength levels
+  - Tuned vibration effects and intensity levels
+
+* Glyph Interface:
+  - Redrew the Phone (4a) settings device preview artwork with centred cameras
+  - Updated preview brightness scaling to use a curved scale matching hardware behavior
+  - Fixed default brightness detection on white Phone (4a) units
+  - Stopped busy-waiting in the Glyph animation preview loop
