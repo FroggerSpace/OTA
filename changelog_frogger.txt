@@ -1,4 +1,30 @@
 ====================
+     2026-12-27
+====================
+LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)
+Security patch: 2026-12-01
+
+* OTA:
+  - Added OTA support
+
+* Display & SystemUI:
+  - Omitted display modes with timing below 60Hz
+  - Aligned status bar and rounded corner padding with QS
+  - Aligned SurfaceFlinger properties with FP6
+
+* NFC & Secure Element:
+  - Fixed NFC not working (ST21*/ST54* chip names and nfc_getcplc_completed label)
+  - Added SIM1 and SIM2 instances to secure element
+
+* Device & Kernel Cleanup:
+  - Fixed ext kernel module ordering, disabled unused DTB merge wildcard, and set force_sysfs_fallback=1 via cmdline
+
+* Glyph Interface:
+  - Improved brightness for curved scale
+  - Fixed charging indicator
+
+
+====================
      2026-12-05
 ====================
 LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)

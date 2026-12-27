@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1796495055,
+    "datetime": 1798376874,
     "files": [
       {
-        "filename": "lineage-24.0-20261205-UNOFFICIAL-frogger.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "lineage-24.0-20261227-UNOFFICIAL-frogger.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4925:163748,payload.bin:4925:1788686214,payload_properties.txt:1788691197:156,apex_info.pb:2185:1481,care_map.pb:3713:1165,metadata:69:677,metadata.pb:814:1323                        ",
-        "sha256": "f1601c596050c80d3bec941c068ac27fe039064126eb85c67cdfe289a6bbde13",
-        "size": 1788694351,
-        "url": "https://github.com/FroggerSpace/OTA/releases/download/20261205/lineage-24.0-20261205-UNOFFICIAL-frogger.zip"
+        "ota_property_files": "payload_metadata.bin:4925:163752,payload.bin:4925:1789481657,payload_properties.txt:1789486640:156,apex_info.pb:2185:1481,care_map.pb:3713:1165,metadata:69:677,metadata.pb:814:1323",
+        "sha256": "28ffa086d3b60f7167a41daa08db2467e21950af37b552837de308f27a5fd09c",
+        "size": 1789489795,
+        "url": "https://github.com/FroggerSpace/OTA/releases/download/20261227/lineage-24.0-20261227-UNOFFICIAL-frogger.zip"
       }
     ],
     "type": "UNOFFICIAL",
