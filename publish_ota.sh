@@ -191,10 +191,23 @@ open(os.path.expanduser("~/ota_notes.md"), "w").write(
 )
 EOF
 
-echo ">>> Generated changelog preview:"
-head -n 35 "$OTA_DIR/changelog_frogger.txt"
 if [[ "$AUTO_YES" -eq 0 ]]; then
-  read -r -p ">>> Press Enter to commit & publish (Ctrl+C to abort)... " _
+  while true; do
+    echo ">>> Generated changelog preview:"
+    head -n 35 "$OTA_DIR/changelog_frogger.txt"
+    read -r -p ">>> [Enter] publish, [e] edit changelog, [q] abort: " ans
+    case "${ans,,}" in
+      ""|y|yes) break ;;
+      e|edit) "${EDITOR:-nano}" "$OTA_DIR/changelog_frogger.txt" ;;
+      q|quit|n|no)
+        git -C "$OTA_DIR" checkout -- frogger.json changelog_frogger.txt
+        rm -f "$HOME/ota_notes.md"
+        echo ">>> Aborted and reverted local changes."
+        exit 0
+        ;;
+      *) echo ">>> Type Enter, e, or q." ;;
+    esac
+  done
 fi
 
 cd "$OTA_DIR"
