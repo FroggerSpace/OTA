@@ -167,7 +167,7 @@ entry = (
     f"====================\n"
     f"LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)\n"
     f"Security patch: {patch}\n\n"
-    f"{body}\n\n\n"
+    f"{body.rstrip()}\n\n\n"
 )
 
 if date_s not in old_cl:
@@ -214,7 +214,7 @@ cd "$OTA_DIR"
 git add frogger.json changelog_frogger.txt
 if ! git diff --cached --quiet; then
   MSG="frogger: Publish $TAG UNOFFICIAL build"
-  [[ "$TEST_FLAG" -eq 1 ]] && MSG="frogger: Publish $TAG test UNOFFICIAL build"
+  [[ "$TEST_FLAG" -eq 1 ]] && MSG="frogger: Publish $TAG UNOFFICIAL build [TEST]"
   GIT_COMMITTER_NAME="$AUTHOR_NAME" GIT_COMMITTER_EMAIL="$AUTHOR_EMAIL" \
     git commit --author="$AUTHOR_NAME <$AUTHOR_EMAIL>" -s -m "$MSG"
   git push origin main
