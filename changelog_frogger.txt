@@ -1,4 +1,21 @@
 ====================
+     2026-12-30 (TEST)
+====================
+LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)
+Security patch: 2026-12-01
+
+* Device Tree:
+  - frogger: rro: Update display shape and rounded corner radius
+
+* Glyph Interface:
+  - Added Glyph Composer (preview, selector, creator, ringtone support)
+  - Fixed face-down shake detection while charging
+  - Switched progress indicator to a single top-down white bar
+  - Added toggle to allow the red LED in animations
+  - Added support for selecting custom Essential LEDs
+
+
+====================
      2026-12-27
 ====================
 LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)
