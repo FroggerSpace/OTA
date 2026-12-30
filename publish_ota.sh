@@ -21,7 +21,7 @@ else
   OUT="$ROM_ROOT/out/target/product/frogger"
 fi
 
-OTA_REPO="FroggerSpace/OTA"
+OTA_REPO="FroggerSpace/Releases"
 OTA_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 AUTHOR_NAME="Samarth"
 AUTHOR_EMAIL="smrth097@gmail.com"
@@ -73,7 +73,7 @@ with open(json_path, "w") as f:
             "ota_property_files": opf,
             "sha256": zsha,
             "size": sz,
-            "url": f"https://github.com/FroggerSpace/OTA/releases/download/{tag}/{fn}",
+            "url": f"https://github.com/FroggerSpace/Releases/releases/download/{tag}/{fn}",
         }],
         "type": "UNOFFICIAL",
         "version": "24.0",

@@ -9,7 +9,7 @@
         "ota_property_files": "payload_metadata.bin:4925:163752,payload.bin:4925:1789534839,payload_properties.txt:1789539822:156,apex_info.pb:2185:1481,care_map.pb:3713:1165,metadata:69:677,metadata.pb:814:1323",
         "sha256": "d1422ea0ff5372886b48ff60ff1749eab91f0769bb0ba479b7b1ce990c7d313f",
         "size": 1789542977,
-        "url": "https://github.com/FroggerSpace/OTA/releases/download/20261230/lineage-24.0-20261230-UNOFFICIAL-frogger.zip"
+        "url": "https://github.com/FroggerSpace/Releases/releases/download/20261230/lineage-24.0-20261230-UNOFFICIAL-frogger.zip"
       }
     ],
     "type": "UNOFFICIAL",

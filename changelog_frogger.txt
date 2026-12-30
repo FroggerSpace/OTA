@@ -21,9 +21,6 @@ Security patch: 2026-12-01
 LineageOS 24.0 UNOFFICIAL - Nothing Phone (4a) (frogger)
 Security patch: 2026-12-01
 
-* OTA:
-  - Added OTA support
-
 * Display & SystemUI:
   - Omitted display modes with timing below 60Hz
   - Aligned status bar and rounded corner padding with QS
